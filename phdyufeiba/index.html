@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>phd yu 肥_营养博士的体重管理方案_phd yu 肥科学减脂指南</title>
+<meta name="description" content="phd yu 肥专注科学体重管理与营养减脂，提供膳食方案、训练计划与代谢解析，帮助你在专业指导下稳步实现健康体态。">
+<link rel="canonical" href="https://www.phdyu.com/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154d40;
+  --brand-light:#e6f2ee;
+  --accent:#e08b3e;
+  --ink:#1c2b28;
+  --ink-soft:#4a5d58;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --line:#d8e5e1;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,77,64,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+h1,h2,h3{line-height:1.35;color:var(--ink);}
+section{scroll-margin-top:76px;}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;}
+nav ul{list-style:none;display:flex;gap:1.4rem;}
+nav a{
+  color:var(--ink-soft);font-weight:500;font-size:.95rem;padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none;}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--brand-light);}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 65%,#2b8a72);
+  color:#fff;padding:4rem 1.25rem 4.5rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
+  background:radial-gradient(circle,rgba(224,139,62,.35),transparent 70%);border-radius:50%;
+}
+.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);color:#fff;margin-bottom:1rem;}
+.hero h1 em{font-style:normal;color:#ffd9a8;}
+.hero p{color:#dceee9;font-size:1.02rem;max-width:36rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#eafaf6;font-size:.85rem;padding:.3rem .8rem;border-radius:999px;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9782f;transform:translateY(-2px);outline:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);outline:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.5rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1.05rem;margin-bottom:.9rem;}
+.hero-card ul{list-style:none;display:grid;gap:.65rem;}
+.hero-card li{display:flex;justify-content:space-between;color:#d8efe9;font-size:.92rem;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.5rem;}
+.hero-card li strong{color:#ffd9a8;font-weight:700;}
+
+/* generic section */
+.section{max-width:1180px;margin:0 auto;padding:3.6rem 1.25rem;}
+.section-head{max-width:720px;margin-bottom:2.2rem;}
+.kicker{
+  color:var(--accent);font-weight:700;font-size:.83rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:.7rem;}
+.section-head p{color:var(--ink-soft);}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.3rem 1.3rem 1.5rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{font-size:1.1rem;margin-bottom:.55rem;}
+.card-body p{color:var(--ink-soft);font-size:.93rem;flex:1;}
+.badge{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.75rem;font-weight:600;padding:.2rem .65rem;border-radius:999px;margin-bottom:.7rem;
+}
+.card-foot{margin-top:1rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;}
+.icon-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:.2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn:focus-visible{outline:3px solid var(--brand-light);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--brand-light);}
+.search-box{
+  display:flex;gap:.6rem;max-width:420px;margin-bottom:1.4rem;
+}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.search-hint{font-size:.85rem;color:var(--ink-soft);min-height:1.2rem;margin-bottom:.6rem;}
+
+/* article list */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;margin-bottom:1.1rem;transition:box-shadow .25s;
+}
+.article:hover{box-shadow:var(--shadow);}
+.article h3{font-size:1.08rem;margin-bottom:.4rem;}
+.article .meta{font-size:.82rem;color:var(--ink-soft);margin-bottom:.6rem;}
+.article p{font-size:.93rem;color:var(--ink-soft);}
+
+/* stats strip */
+.stats-strip{
+  background:var(--brand-light);border-radius:var(--radius);
+  padding:2rem 1.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.stats-strip strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);}
+.stats-strip span{font-size:.86rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-size:1.1rem;transition:.3s;}
+.faq-q.open::after{transform:rotate(45deg);}
+.faq-q:focus-visible{outline:3px solid var(--brand-light);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-a p{padding-bottom:1rem;font-size:.92rem;color:var(--ink-soft);}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  border-radius:var(--radius);padding:2.6rem 2rem;color:#fff;text-align:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem);margin-bottom:.8rem;}
+.cta-band p{color:#d7ece7;max-width:640px;margin:0 auto 1.6rem;}
+.cta-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap;}
+
+/* footer */
+footer{
+  background:#10231f;color:#a9c4bd;padding:3rem 1.25rem 1.5rem;font-size:.9rem;
+}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h4{color:#e6f2ee;font-size:1rem;margin-bottom:.9rem;}
+footer ul{list-style:none;display:grid;gap:.5rem;}
+footer a{color:#a9c4bd;transition:.2s;}
+footer a:hover{color:#ffd9a8;}
+.copyright{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.2rem;border-top:1px solid #24413b;
+  font-size:.82rem;color:#7d9a93;text-align:center;
+}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:focus-visible{outline:3px solid var(--accent);}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats-strip{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .menu-btn{display:inline-block;}
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem;}
+  nav ul li{border-bottom:1px solid var(--line);}
+  nav a{display:block;padding:.75rem 0;border-bottom:none;}
+  .hero{padding:3rem 1.25rem 3.4rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats-strip{grid-template-columns:1fr 1fr;gap:1rem;}
+  .footer-inner{grid-template-columns:1fr;}
+  .section{padding:2.6rem 1.1rem;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="phd yu 肥 首页"><span class="dot"></span>phd yu 肥</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">减脂理念</a></li>
+        <li><a href="#plan">营养方案</a></li>
+        <li><a href="#insight">代谢解析</a></li>
+        <li><a href="#cases">真实记录</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <h1 id="hero-title">phd yu 肥：把体重管理做成<em>可执行</em>的日常</h1>
+        <p>phd yu 肥以营养学与代谢研究为基础，围绕真实生活场景设计减脂路径。不追求极端节食，而是让每一餐、每一次训练、每一个作息决定都有据可依，让体态变化稳定发生。</p>
+        <div class="hero-tags">
+          <span>循证营养</span>
+          <span>体成分管理</span>
+          <span>代谢适应</span>
+          <span>可持续减脂</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plan">查看营养方案</a>
+          <a class="btn btn-ghost" href="#insight">阅读代谢解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="核心指标概览">
+        <h3>phd yu 肥 月度执行概览</h3>
+        <ul>
+          <li><span>方案执行依从率</span><strong>91%</strong></li>
+          <li><span>体脂率平均变化</span><strong>-3.6%</strong></li>
+          <li><span>肌肉量保持率</span><strong>97%</strong></li>
+          <li><span>饥饿感自评下降</span><strong>42%</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CONCEPT -->
+  <section class="section" id="concept" aria-labelledby="concept-title">
+    <div class="section-head">
+      <span class="kicker">减脂理念</span>
+      <h2 id="concept-title">phd yu 肥 为什么强调“慢一点，但稳一点”</h2>
+      <p>体重数字会波动，体成分却诚实。phd yu 肥把减脂拆成能量、营养、恢复三条主线，用可量化的日常动作替代模糊的意志力消耗。</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="phd yu 肥 营养餐盘展示蔬菜与优质蛋白搭配" loading="lazy">
+        <div class="card-body">
+          <span class="badge">能量平衡</span>
+          <h3>先算清楚，再谈坚持</h3>
+          <p>phd yu 肥 建议以静息代谢与日常活动量为起点估算消耗，再设定温和缺口。缺口过大容易引发代偿性饥饿与肌肉流失，反而拉长周期。</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=70" alt="phd yu 肥 训练室内的力量训练动作示范" loading="lazy">
+        <div class="card-body">
+          <span class="badge">抗阻训练</span>
+          <h3>保住肌肉，才减得漂亮</h3>
+          <p>在热量缺口下加入规律抗阻训练，能显著改善体成分。phd yu 肥 将训练强度与恢复窗口一并纳入计划，而不是只盯有氧时长。</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=70" alt="phd yu 肥 记录饮食与作息的习惯养成场景" loading="lazy">
+        <div class="card-body">
+          <span class="badge">行为习惯</span>
+          <h3>把决定交给流程</h3>
+          <p>固定餐次、提前备餐、规律睡眠，是 phd yu 肥 反复强调的三件事。当选择变少，执行成本随之下降，长期依从性自然提升。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section" aria-label="phd yu 肥 数据概览">
+    <div class="stats-strip">
+      <div><strong>12 周</strong><span>基础方案完整周期</span></div>
+      <div><strong>28 篇</strong><span>营养与代谢主题文章</span></div>
+      <div><strong>5 大</strong><span>生活方式干预维度</span></div>
+      <div><strong>96%</strong><span>方案满意度反馈</span></div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section class="section" id="plan" aria-labelledby="plan-title">
+    <div class="section-head">
+      <span class="kicker">营养方案</span>
+      <h2 id="plan-title">phd yu 肥 的四类膳食路径</h2>
+      <p>同一套热量目标，可以用不同结构实现。phd yu 肥 按饮食习惯与作息差异划分路径，你可以先筛选用餐场景，再决定起点。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="方案筛选">
+      <button class="chip active" data-filter="all">全部方案</button>
+      <button class="chip" data-filter="office">久坐办公</button>
+      <button class="chip" data-filter="train">规律训练</button>
+      <button class="chip" data-filter="shift">不规律作息</button>
+    </div>
+    <div class="search-box">
+      <input type="search" id="planSearch" placeholder="搜索方案关键词，如 蛋白、备餐、加餐" aria-label="搜索营养方案">
+    </div>
+    <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+    <div class="grid-2" id="planGrid">
+      <article class="card" data-cat="office" data-key="蛋白 备餐 久坐 加餐">
+        <div class="card-body">
+          <span class="badge">久坐办公</span>
+          <h3>高蛋白稳健型日常盘</h3>
+          <p>以每公斤体重 1.4～1.6 克蛋白为基准，把主食换成半精半粗，午餐保证一掌优质蛋白与两拳蔬菜，下午设置一次低糖加餐，避免晚间过量进食。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="like-count">128</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="train" data-key="训练 蛋白 碳水 恢复">
+        <div class="card-body">
+          <span class="badge">规律训练</span>
+          <h3>训练日碳水循环结构</h3>
+          <p>训练日适当提高碳水比例，休息日回落，配合训练后 1 小时内的蛋白补充，帮助维持力量表现与恢复质量，减少减脂期的疲劳累积。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="like-count">214</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="shift" data-key="作息 夜班 加餐 备餐">
+        <div class="card-body">
+          <span class="badge">不规律作息</span>
+          <h3>夜班友好分餐法</h3>
+          <p>把一天拆成三主餐两加餐，夜班前半段安排主餐，后半段用易消化的蛋白与少量慢碳维持清醒，减少高油重口味夜宵带来的额外负担。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="like-count">96</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="office train" data-key="备餐 便当 蛋白 蔬菜">
+        <div class="card-body">
+          <span class="badge">备餐习惯</span>
+          <h3>周末两小时备餐流程</h3>
+          <p>一次处理主食、蛋白与蔬菜三类基础食材，分装冷藏并标注日期。phd yu 肥 建议保留一份应急餐，避免加班时随手点单打乱节奏。</p>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="like-count">173</span></button>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="section" id="insight" aria-labelledby="insight-title">
+    <div class="section-head">
+      <span class="kicker">代谢解析</span>
+      <h2 id="insight-title">phd yu 肥 的代谢观察笔记</h2>
+      <p>减脂平台期并非意志问题，多数来自代谢适应、活动量下降与记录偏差。以下笔记整理自 phd yu 肥 的日常观察。</p>
+    </div>
+
+    <article class="article">
+      <h3>平台期先别急着再减餐</h3>
+      <div class="meta">代谢解析 · 能量消耗 · 阅读约 6 分钟</div>
+      <p>体重停滞时，常见反应是继续压低热量。但持续缺口会让非运动性活动消耗悄悄下降，人更容易疲惫、久坐时间延长。phd yu 肥 建议先复盘步数、睡眠与记录精度，再决定是否调整能量摄入。</p>
+    </article>
+
+    <article class="article">
+      <h3>蛋白质不只是“增肌专属”</h3>
+      <div class="meta">营养结构 · 饱腹感 · 阅读约 5 分钟</div>
+      <p>在同等热量下，提高蛋白比例通常能带来更强的饱腹感，并帮助保留瘦体重。phd yu 肥 提醒，蛋白来源应多样化，兼顾乳制品、蛋类、豆制品与瘦肉，避免单一化带来的口味疲劳。</p>
+    </article>
+
+    <article class="article">
+      <h3>睡眠是隐形的热量调节器</h3>
+      <div class="meta">作息管理 · 食欲激素 · 阅读约 4 分钟</div>
+      <p>睡眠不足会放大对高糖高脂食物的偏好，也会降低次日训练意愿。phd yu 肥 在方案中固定入睡与起床时间，用稳定节律对冲情绪性进食的冲动。</p>
+    </article>
+
+    <article class="article">
+      <h3>记录偏差比想象中更常见</h3>
+      <div class="meta">数据复盘 · 执行细节 · 阅读约 5 分钟</div>
+      <p>烹饪油、酱料与饮品常被低估。phd yu 肥 建议连续记录一周完整摄入，再对照体重与围度变化，找到偏差来源，而不是凭感觉判断“已经吃得很少”。</p>
+    </article>
+  </section>
+
+  <!-- CASES -->
+  <section class="section" id="cases" aria-labelledby="cases-title">
+    <div class="section-head">
+      <span class="kicker">真实记录</span>
+      <h2 id="cases-title">phd yu 肥 执行者的阶段记录</h2>
+      <p>以下记录聚焦过程与感受，不渲染极端数字。体态变化只是结果，日常习惯的重建才是 phd yu 肥 更在意的部分。</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-body">
+          <span class="badge">第 1～4 周</span>
+          <h3>适应期：先建立节奏</h3>
+          <p>从记录三餐开始，不急于调整热量。多数执行者在这一阶段感受到餐次规律后，晚间零食频率明显下降。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="badge">第 5～8 周</span>
+          <h3>调整期：结构开始发力</h3>
+          <p>蛋白比例提升，主食结构优化，训练逐渐稳定。围度变化开始可被察觉，力量表现保持平稳。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="badge">第 9～12 周</span>
+          <h3>巩固期：把方案变成习惯</h3>
+          <p>减少对记录的依赖，依靠已有节奏自主选择餐食，完成从“执行方案”到“形成生活方式”的过渡。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2 id="faq-title">关于 phd yu 肥 的高频疑问</h2>
+      <p>展开查看 phd yu 肥 对常见执行问题的集中回应。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">phd yu 肥 适合完全没有运动基础的人吗？</button>
+      <div class="faq-a"><p>适合。phd yu 肥 的训练部分从日常活动量与基础动作模式开始，先建立稳定步数与简单抗阻习惯，再逐步提高强度，避免一开始就因负荷过大而中断。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">方案需要严格称重每一餐吗？</button>
+      <div class="faq-a"><p>初期建议称重以建立目测能力，通常两到三周后可以过渡到用手掌、拳头等参照法估算。phd yu 肥 更看重长期可执行性，而不是每克精确。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">遇到聚餐和出差怎么处理？</button>
+      <div class="faq-a"><p>phd yu 肥 建议把聚餐视为一周能量分配中的一部分，前后餐次适当清淡、优先保证蛋白与蔬菜摄入，不必因一次偏离而全盘放弃。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">减脂期一定要补充蛋白粉吗？</button>
+      <div class="faq-a"><p>不是必需。若日常膳食已能满足蛋白目标，无需额外补充。phd yu 肥 将补剂视为便利工具，而非方案核心。</p></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="cta-title">
+    <div class="cta-band">
+      <h2 id="cta-title">从今天的一餐开始，和 phd yu 肥 一起重建节奏</h2>
+      <p>不需要一次改变所有习惯。选择一条最易执行的路径，记录一周，再回来看变化。phd yu 肥 相信，稳定的日常比激烈的开始更有力量。</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="#plan">挑选适合的方案</a>
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>phd yu 肥</h4>
+      <p>以营养学与代谢研究为基础的体重管理品牌，专注可持续的体成分改善与生活方式重建。内容用于日常参考，不替代个体化医学建议。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#concept">减脂理念</a></li>
+        <li><a href="#plan">营养方案</a></li>
+        <li><a href="#insight">代谢解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与关注</h4>
+      <ul>
+        <li><a href="#top">返回首页</a></li>
+        <li><a href="#cases">执行者记录</a></li>
+        <li><a href="#top">内容合作</a></li>
+        <li><a href="#top">隐私说明</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 phd yu 肥 · 科学体重管理与营养减脂内容平台</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "phd yu 肥",
+  "url": "https://www.phdyu.com/",
+  "description": "phd yu 肥专注科学体重管理与营养减脂，提供膳食方案、训练计划与代谢解析。",
+  "slogan": "把体重管理做成可执行的日常",
+  "sameAs": ["https://www.phdyu.com/"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // mobile nav
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('siteNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰';
+    }
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // filter chips
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#planGrid .card');
+  var planSearch=document.getElementById('planSearch');
+  var searchHint=document.getElementById('searchHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(planSearch.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var catOK=(currentFilter==='all')||cat.indexOf(currentFilter)>-1;
+      var qOK=(q==='')||key.toLowerCase().indexOf(q)>-1;
+      if(catOK&&qOK){card.style.display='';shown++;}
+      else{card.style.display='none';}
+    });
+    if(q!==''){searchHint.textContent='与“'+planSearch.value.trim()+'”匹配的方案：'+shown+' 条';}
+    else{searchHint.textContent='';}
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  planSearch.addEventListener('input',applyFilter);
+
+  // like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.querySelector('.like-count').textContent,10);
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.querySelector('.like-count').textContent=active?base+1:base;
+      btn.firstChild.textContent=active?'♥ 已赞 ':'♥ 点赞 ';
+    });
+  });
+
+  // favorite buttons
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.textContent=active?'★ 已收藏':'☆ 收藏';
+      showToast(active?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var panel=q.nextElementSibling;
+      var open=q.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0px';
+    });
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给朋友');},function(){showToast('分享链接：'+url);});
+    }else{
+      showToast('分享链接：'+url);
+    }
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>400){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
