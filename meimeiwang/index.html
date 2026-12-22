@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美美网官网首页_美妆护肤购物_正品美妆优惠团购</title>
+<meta name="description" content="美美网官网首页，汇集美妆护肤、彩妆香氛、个护洗护等正品好物，提供限时团购、会员权益与美妆资讯，官方直营保障。">
+<meta name="keywords" content="美美网,美美网官网首页,美妆护肤,正品美妆,美妆团购,美妆优惠">
+<link rel="canonical" href="https://www.meimeiwang.example/">
+<meta property="og:title" content="美美网官网首页_美妆护肤购物_正品美妆优惠团购">
+<meta property="og:description" content="美美网官网首页，正品美妆护肤购物平台，限时团购、会员权益与专业美妆资讯一站直达。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "美美网",
+  "url": "https://www.meimeiwang.example/",
+  "description": "美美网是专注美妆护肤与正品好物的购物平台，提供限时团购、会员权益和专业美妆资讯。",
+  "slogan": "正品美妆，美美生活",
+  "foundingDate": "2018-03-18",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-800-1234",
+    "contactType": "customer service",
+    "areaServed": "CN",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c2146e;
+  --brand-dark:#8e0c50;
+  --brand-soft:#fde9f3;
+  --accent:#2f5fd0;
+  --ink:#1d1b24;
+  --ink-2:#4a4658;
+  --ink-3:#726d85;
+  --line:#e6e2ee;
+  --bg:#fbf9fd;
+  --bg-2:#f3eefb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(46,24,66,.10);
+  --shadow-sm:0 4px 14px rgba(46,24,66,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+ul{padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#ffd6ea;color:#4b0726}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#ff8fc7);
+  display:inline-block;
+}
+.logo small{font-size:.62rem;font-weight:600;color:var(--ink-3);letter-spacing:.18em}
+
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid #f3c2dd;color:var(--brand-dark);
+  border-radius:10px;padding:.42rem .8rem;font-size:.92rem;font-weight:600;cursor:pointer;
+}
+.main-nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  padding:.4rem .68rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{color:var(--brand-dark);background:var(--brand-soft)}
+
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:12rem;max-width:40vw;padding:.45rem .75rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.45rem .85rem;font-size:.92rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 15% -10%,#ffe4f2 0%,transparent 60%),
+             radial-gradient(900px 500px at 90% 10%,#e6e9ff 0%,transparent 55%),
+             linear-gradient(180deg,#fdf7fb,#f6f2fd);
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-dark);background:#fff;border:1px solid #f3c2dd;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,#ffd6ea 62%)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.1rem);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;
+  padding:.7rem 1.4rem;font-weight:700;font-size:1rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(194,20,110,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#f0bfdc}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:var(--ink-3)}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;border:1px solid var(--line);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .tag{
+  font-size:.78rem;font-weight:800;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0}
+.alt{background:linear-gradient(180deg,#fff,#faf7fd)}
+
+/* Filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:#f0bfdc;color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(194,20,110,.24)}
+
+/* Product grid */
+.grid-cards{display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0bfdc}
+.card .thumb{position:relative;background:var(--bg-2)}
+.card .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(194,20,110,.92);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.meta-row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;font-size:.86rem}
+.price{color:var(--brand-dark);font-weight:800;font-size:1.05rem}
+.price s{color:var(--ink-3);font-weight:500;font-size:.82rem;margin-left:.35rem}
+.card-actions{display:flex;gap:.5rem;padding:0 1rem 1rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.4rem .5rem;font-size:.84rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:#f0bfdc;color:var(--brand-dark)}
+.mini-btn.liked{background:var(--brand-soft);border-color:#f0bfdc;color:var(--brand-dark)}
+.mini-btn.saved{background:#eef1ff;border-color:#c9d3ff;color:#31499f}
+.hidden{display:none !important}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Feature / editorial */
+.editorial{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.editorial img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.kv-list{list-style:none;padding:0;display:grid;gap:.9rem}
+.kv-list li{display:flex;gap:.8rem;align-items:flex-start}
+.kv-list .k{
+  flex:0 0 2.3rem;height:2.3rem;border-radius:11px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.92rem;
+}
+.kv-list strong{display:block}
+.kv-list span{color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q .ic{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item[open] .faq-q .ic, .faq-item.show .faq-q .ic{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.95rem}
+
+/* Reviews */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:.7rem;
+}
+.review .who{display:flex;align-items:center;gap:.7rem}
+.avatar{
+  width:2.5rem;height:2.5rem;border-radius:50%;background:linear-gradient(135deg,#ffd6ea,#dfe4ff);
+  display:grid;place-items:center;font-weight:800;color:var(--brand-dark);font-size:.9rem;flex:none;
+}
+.review .who b{display:block;font-size:.95rem}
+.review .who span{font-size:.8rem;color:var(--ink-3)}
+.stars{color:#f0a020;letter-spacing:.1em;font-size:.92rem}
+.review p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(120deg,#8e0c50,#c2146e 45%,#6b3fc0);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:44rem;margin:0 auto 1.4rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  padding:.72rem 1rem;border-radius:12px;border:none;width:min(22rem,80vw);font-size:.95rem;
+}
+.cta-form input:focus{outline:3px solid #ffd6ea;outline-offset:2px}
+.cta-form button{
+  background:#fff;color:var(--brand-dark);border:none;border-radius:12px;
+  padding:.72rem 1.5rem;font-weight:800;font-size:.98rem;cursor:pointer;transition:transform .18s;
+}
+.cta-form button:hover{transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#1e1a2b;color:#cdc7dd;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#cdc7dd}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.5rem;font-size:.92rem}
+.site-footer p{font-size:.92rem;color:#a9a2bd}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.86rem;color:#9c96b0;
+}
+
+/* Toast + modal + top */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#241f34;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.92rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(24,18,38,.55);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(194,20,110,.35);opacity:0;pointer-events:none;transition:all .25s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .grid-cards{grid-template-columns:repeat(3,1fr)}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:inline-block;margin-left:auto}
+  .main-nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.25rem;
+    display:none;padding:.4rem 0 .6rem;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.6rem .8rem}
+  .search-box{width:100%;margin-left:0;order:5}
+  .search-box input{width:100%;max-width:none}
+  .hero-grid{grid-template-columns:1fr}
+  .editorial{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .grid-cards{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="美美网官网首页"><span class="dot" aria-hidden="true"></span>美美网<small>MEIMEI</small></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#goods">美妆好物</a>
+      <a href="#story">品牌理念</a>
+      <a href="#guide">选购指南</a>
+      <a href="#voices">用户口碑</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索美妆护肤好物…" aria-label="搜索美妆护肤好物">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方直营 · 正品保障</span>
+        <h1>美美网官网首页，把<em>正品美妆护肤</em>装进每一次日常</h1>
+        <p class="lead">美美网汇聚彩妆、护肤、香氛与个护洗护等全线好物，坚持品牌官方授权与入库双重质检，用透明的价格、清晰的使用建议和贴心的会员权益，让选购美妆护肤变成一件轻松又安心的事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#goods">浏览美妆好物</a>
+          <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><span>合作品牌与单品</span></div>
+          <div><strong>98.6%</strong><span>正品安心满意度</span></div>
+          <div><strong>48小时</strong><span>核心城市发货时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=80" alt="美美网官网首页展示的美妆护肤产品组合，包含精华液、面霜与彩妆用品" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Goods -->
+  <section id="goods" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Curated Beauty</span>
+        <h2>美美网精选美妆好物</h2>
+        <p>从基础护肤到日常彩妆，每一件商品都经过官方授权核验与批次质检。可按下方标签筛选，快速找到适合自己的美妆护肤单品。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="商品分类筛选">
+        <button class="chip" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" aria-pressed="false" data-filter="skincare">护肤</button>
+        <button class="chip" aria-pressed="false" data-filter="makeup">彩妆</button>
+        <button class="chip" aria-pressed="false" data-filter="fragrance">香氛</button>
+        <button class="chip" aria-pressed="false" data-filter="body">个护洗护</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="skincare" data-name="舒缓修护精华液">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="舒缓修护精华液产品瓶身，适合敏感肌日常护理" loading="lazy"><span class="badge">官方直营</span></div>
+          <div class="card-body">
+            <h3>舒缓修护精华液 30ml</h3>
+            <p>含舒缓保湿成分，质地清爽易吸收，适合换季泛红肌肤日常使用。</p>
+            <div class="meta-row"><span class="price">¥189<small></small></span><span><span class="like-count">126</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="126">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="skincare" data-name="高保湿面霜">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80" alt="高保湿面霜罐装产品，白色膏体质地适合干性肌肤" loading="lazy"><span class="badge">热销</span></div>
+          <div class="card-body">
+            <h3>高保湿滋润面霜 50g</h3>
+            <p>长效锁水配方，秋冬季节为干燥肌肤提供持续滋润与柔软触感。</p>
+            <div class="meta-row"><span class="price">¥239</span><span><span class="like-count">98</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="98">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="makeup" data-name="丝绒雾面口红">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80" alt="丝绒雾面口红产品与试色，呈现哑光色彩效果" loading="lazy"><span class="badge">新品</span></div>
+          <div class="card-body">
+            <h3>丝绒雾面口红 3.5g</h3>
+            <p>细腻粉质不易拔干，多个显白色号可选，日常通勤与聚会都合适。</p>
+            <div class="meta-row"><span class="price">¥169</span><span><span class="like-count">214</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="214">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="makeup" data-name="轻透粉底液">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?auto=format&fit=crop&w=800&q=80" alt="轻透粉底液瓶装产品，打造自然服帖底妆" loading="lazy"><span class="badge">人气</span></div>
+          <div class="card-body">
+            <h3>轻透持妆粉底液 30ml</h3>
+            <p>轻薄服帖不易卡粉，打造自然通透底妆，持妆时间更从容。</p>
+            <div class="meta-row"><span class="price">¥259</span><span><span class="like-count">157</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="157">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fragrance" data-name="木质调淡香水">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80" alt="木质调淡香水玻璃瓶装产品，瓶身简洁适合日常携带" loading="lazy"><span class="badge">香氛</span></div>
+          <div class="card-body">
+            <h3>木质调淡香水 50ml</h3>
+            <p>前调清新柑橘，中后调沉稳木质，留香自然适合通勤与约会场合。</p>
+            <div class="meta-row"><span class="price">¥329</span><span><span class="like-count">86</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="86">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="body" data-name="氨基酸温和洁面">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80" alt="氨基酸温和洁面产品，适合日常洁面使用" loading="lazy"><span class="badge">口碑</span></div>
+          <div class="card-body">
+            <h3>氨基酸温和洁面乳 120g</h3>
+            <p>温和清洁多余油脂与残留彩妆，洗后不紧绷，适合早晚日常护理。</p>
+            <div class="meta-row"><span class="price">¥79</span><span><span class="like-count">132</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="132">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="body" data-name="滋养护发精油">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=800&q=80" alt="滋养护发精油瓶装产品，用于改善头发干枯毛躁" loading="lazy"><span class="badge">洗护</span></div>
+          <div class="card-body">
+            <h3>滋养护发精油 100ml</h3>
+            <p>轻盈不黏腻，帮助改善毛躁与干枯，洗发后或吹干前均可使用。</p>
+            <div class="meta-row"><span class="price">¥129</span><span><span class="like-count">74</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="74">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="skincare" data-name="烟酰胺焕亮安瓶">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80" alt="烟酰胺焕亮安瓶精华产品，独立小瓶包装便于携带" loading="lazy"><span class="badge">限定</span></div>
+          <div class="card-body">
+            <h3>烟酰胺焕亮安瓶 7支装</h3>
+            <p>独立小瓶便携卫生，帮助匀亮肤色，适合出差与旅行期间使用。</p>
+            <div class="meta-row"><span class="price">¥199</span><span><span class="like-count">118</span> 人喜欢</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="118">♡ 喜欢</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <p class="empty-tip hidden" id="emptyTip">没有找到与该关键词匹配的美妆护肤好物，换个关键词试试，或浏览“全部”分类。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story / advantages -->
+  <section id="story">
+    <div class="wrap editorial">
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem">
+          <span class="tag">Why Meimei</span>
+          <h2>为什么选择美美网官网</h2>
+          <p>美美网从供应链源头入手，把正品保障、透明价格与专业内容放在同等重要的位置，让每一次美妆护肤采购都更值得信赖。</p>
+        </div>
+        <ul class="kv-list">
+          <li><span class="k">01</span><div><strong>官方授权，源头直供</strong><span>与品牌方及授权渠道建立长期合作，商品来源清晰可追溯，减少中间环节的不确定性。</span></div></li>
+          <li><span class="k">02</span><div><strong>入库双重质检</strong><span>每批次商品在入库与出库环节均进行外观、标签与效期检查，确保到手产品状态良好。</span></div></li>
+          <li><span class="k">03</span><div><strong>透明价格体系</strong><span>活动价格与日常价格清晰展示，不设置隐藏门槛，会员权益与优惠券使用规则一目了然。</span></div></li>
+          <li><span class="k">04</span><div><strong>专业内容陪伴</strong><span>围绕肤质、季节与使用场景提供选购建议与护肤知识，帮助用户建立更理性的美妆护肤习惯。</span></div></li>
+          <li><span class="k">05</span><div><strong>贴心售后服务</strong><span>完善的退换货政策与在线客服支持，遇到问题可及时沟通，售后流程清晰不绕弯。</span></div></li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80" alt="美美网美妆护肤产品陈列场景，展示正品护肤品与彩妆用品" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Beauty Guide</span>
+        <h2>美美网美妆护肤选购指南</h2>
+        <p>面对琳琅满目的美妆护肤商品，了解基础护肤逻辑与彩妆搭配原则，能让选购更高效，也能让日常妆容更贴近真实需求。</p>
+      </div>
+
+      <div class="grid-cards" style="grid-template-columns:repeat(3,1fr)">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="美妆护肤护肤步骤示意图，展示洁面、爽肤与精华顺序" loading="lazy"></div>
+          <div class="card-body">
+            <h3>基础护肤的三步逻辑</h3>
+            <p>清洁、保湿、防晒是日常护肤的基础框架。洁面温和不伤屏障，保湿根据肤质选择质地，防晒则需足量且按需补涂，三者配合比堆叠大量高浓度产品更重要。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="女性日常彩妆妆容展示，自然通勤妆容适合美美网彩妆推荐" loading="lazy"></div>
+          <div class="card-body">
+            <h3>根据肤色选底妆色号</h3>
+            <p>底妆选色建议在下颌线位置试色，自然光下观察是否与颈部衔接。黄调肌肤可优先选择自然偏黄色号，避免过白造成假面感；干皮优先保湿型，油皮优先控油持妆型。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=800&q=80" alt="香水香氛产品静物图，展示淡香水与香调搭配" loading="lazy"></div>
+          <div class="card-body">
+            <h3>香氛使用与叠搭建议</h3>
+            <p>淡香水适合日常通勤，用量控制在手腕与锁骨两处即可。想要层次感，可先喷木质调作底，再叠加柑橘或花香调；夏季宜轻薄清新，冬季可选择更饱满的东方调与木质调。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="换季肌肤护理场景，展示舒缓修护类护肤品" loading="lazy"></div>
+          <div class="card-body">
+            <h3>换季肌肤的护理重点</h3>
+            <p>换季时屏障易受影响，建议精简护肤步骤，减少高浓度功能性产品的叠加，优先补充保湿与舒缓成分，并注意避免频繁去角质，让肌肤有充足时间恢复稳定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="美美网会员权益与优惠活动场景图" loading="lazy"></div>
+          <div class="card-body">
+            <h3>看懂优惠与会员权益</h3>
+            <p>选购前可先查看活动规则与适用范围，区分满减、直降与赠品权益。美美网会员可享积分累计与专属券，建议将常用商品与活动节点结合，避免为凑单购买不需要的品类。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=800&q=80" alt="个护洗护产品摆放场景，展示洗发护发与身体护理用品" loading="lazy"></div>
+          <div class="card-body">
+            <h3>个护洗护的日常搭配</h3>
+            <p>洗护产品应依据发质与头皮状态调整，细软发质宜选择清爽型洗发水，受损发质可搭配护发精油与发膜。身体护理则建议在沐浴后三分钟内涂抹身体乳，锁水效果更理想。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Community</span>
+        <h2>来自美美网用户的声音</h2>
+        <p>我们珍视每一条真实反馈，它们既是对美美网官网选品与服务的检验，也是持续优化物流、客服与内容体验的重要依据。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><div><b>林女士</b><span>混合性肌肤 · 上海</span></div></div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>在美美网买过几次精华和面霜，包装扎实、批次信息清楚。客服对肤质问题解答得很耐心，没有一味推荐高价款，整体体验很省心。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><b>周同学</b><span>油性肌肤 · 广州</span></div></div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>作为学生党最看重价格透明。美美网的优惠规则写得比较清楚，不用凑来凑去。轻透粉底液用下来持妆不错，夏天也没那么快脱妆。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><b>陈女士</b><span>干性肌肤 · 成都</span></div></div>
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <p>高保湿面霜回购过两次，秋冬用着很舒服。物流比预想快，箱内有防震保护，瓶身没有磕碰。希望能多上一些适合敏感肌的香氛类产品。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">何</span><div><b>何先生</b><span>送女友礼物 · 杭州</span></div></div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>不太懂美妆护肤，照着美美网的选购指南挑了木质调淡香水和口红，送人很有面子。页面说明写得很细，作为外行也能看懂，不用反复问人。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">苏</span><div><b>苏女士</b><span>敏感肌 · 南京</span></div></div>
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <p>换季泛红很困扰，参考美美网的换季护理内容精简了步骤，配了舒缓精华，皮肤状态稳定了不少。内容不夸张，没有那种贩卖焦虑的感觉。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">吴</span><div><b>吴女士</b><span>美妆爱好者 · 深圳</span></div></div>
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <p>经常在美美网团购凑单，价格合适。收藏功能方便，想复购的商品能一眼找到。希望会员积分兑换的品类再多一些，比如个护洗护类。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>美美网常见问题</h2>
+        <p>关于美美网官网的下单、正品、物流与售后，这里整理了用户最常关心的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item show">
+          <button class="faq-q" aria-expanded="true">美美网的商品都是正品吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">美美网与品牌方及授权渠道合作，商品入库与出库均进行外观、标签和效期核验。如用户收到的商品存在来源或质量问题，可凭订单信息联系客服申请处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下单后多久发货？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规订单在付款后 48 小时内完成出库，核心城市通常 1 至 3 天送达，偏远地区时效会有所延长。大促期间订单量增加，发货时间可能顺延，页面会同步提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断产品是否适合我的肤质？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先了解自己的肤质与当前肌肤状态，参考商品成分与使用建议进行判断。首次使用新产品时可先在耳后或下颌局部试用，观察 24 小时无异常后再扩大使用范围。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">支持退换货吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">在符合售后政策的前提下，未拆封且不影响二次销售的商品支持退换。涉及个人卫生的品类如唇部彩妆、个护洗护等，拆封后一般不支持无理由退换，具体以商品页面说明为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员权益如何使用？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a">会员登录后可查看积分与专属优惠券，结算时系统会自动匹配可用权益。建议在下单前核对优惠适用范围与有效期，避免过期或与其他活动规则冲突。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>订阅美美网美妆周刊</h2>
+        <p>每周精选美妆护肤好物与季节护理建议，第一时间获取美美网优惠活动与新品上架信息。填写邮箱即可加入，内容简洁不打扰。</p>
+        <form class="cta-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入您的邮箱地址" aria-label="订阅邮箱" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>美美网</h4>
+        <p>美美网官网首页，专注正品美妆护肤与个护洗护好物，以官方授权、透明价格与专业内容，陪伴每一位用户的日常美丽生活。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#goods">美妆好物</a></li>
+          <li><a href="#story">品牌理念</a></li>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>客户服务</h4>
+        <ul>
+          <li><a href="#faq">退换货说明</a></li>
+          <li><a href="#faq">物流与时效</a></li>
+          <li><a href="#faq">会员权益</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>客服热线：400-800-1234</li>
+          <li>服务时间：每日 9:00–21:00</li>
+          <li>邮箱：service@meimeiwang.example</li>
+          <li>地址：上海市徐汇区美美大厦 12 楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美美网 版权所有</span>
+      <span>正品美妆护肤 · 官方直营 · 安心购物</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">美美网服务提示</h3>
+    <p id="modalBody">这里展示美美网的服务说明内容，您可以了解更多正品保障与售后信息。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Category filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('hidden', visible !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){
+      toast('已为您筛选含“' + q + '”的美妆护肤好物');
+      document.getElementById('goods').scrollIntoView({behavior:'smooth'});
+    }else{
+      toast('请输入要搜索的美妆护肤关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like / save */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var card = likeBtn.closest('.card');
+      var countEl = card.querySelector('.like-count');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.textContent = liked ? '♥ 已喜欢' : '♡ 喜欢';
+      countEl.textContent = liked ? base + 1 : base;
+      toast(liked ? '已标记为喜欢，感谢您的反馈' : '已取消喜欢');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可在会员中心查看' : '已取消收藏');
+    }
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('show');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* Newsletter */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    toast('订阅成功，最新美妆周刊将发送至 ' + email);
+    this.reset();
+  });
+
+  /* Modal */
+  var backdrop = document.getElementById('modalBackdrop');
+  function openModal(title, body){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalBody').textContent = body;
+    backdrop.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    backdrop.classList.remove('show');
+  });
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) backdrop.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) backdrop.classList.remove('show');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav highlight */
+  var sections = document.querySelectorAll('main section[id], main[id]');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id = en.target.id;
+        navLinks.forEach(function(a){
+          var href = a.getAttribute('href');
+          a.setAttribute('aria-current', href === '#' + id ? 'true' : 'false');
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('#top, #goods, #story, #guide, #voices, #faq').forEach(function(el){
+    obs.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
